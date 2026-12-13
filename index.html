@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>消防规范查询平台 · 国家标准与行业标准全文库</title>
+<meta name="description" content="汇集建筑防火、消防设施、消防管理等领域国家标准与行业规范，支持分类检索、全文在线阅读。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 装饰背景 -->
+<div class="bg-decor" aria-hidden="true">
+  <span class="grid"></span>
+  <span class="glow g1"></span>
+  <span class="glow g2"></span>
+</div>
+
+<!-- 顶部导航 -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="返回首页">
+      <span class="brand-mark">
+        <svg viewBox="0 0 40 40" width="34" height="34" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 3 L34 9 V20 C34 29 28 35 20 38 C12 35 6 29 6 20 V9 Z" fill="url(#g1)" stroke="rgba(255,255,255,.35)" stroke-width="1"/>
+          <path d="M20 10 C17 16 13 18 13 24 C13 28 16 31 20 32 C24 31 27 28 27 24 C27 20 23 18 22 13 C21 16 19 17 18 19 C17 16 18 12 20 10 Z" fill="#fff"/>
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e23b3b"/><stop offset="1" stop-color="#8b1414"/></linearGradient></defs>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>消防规范库</strong>
+        <em>FIRE CODE LIBRARY</em>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="#/" data-nav="home" class="on">首页</a>
+      <a href="#/library" data-nav="library">规范大全</a>
+      <a href="#/categories" data-nav="categories">分类索引</a>
+      <a href="#/about" data-nav="about">关于本站</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-search" id="headerSearchBtn" title="搜索规范" aria-label="搜索">
+        <svg viewBox="0 0 24 24" width="19" height="19"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="hero-tag"><span class="dot"></span> 权威汇编 · 持续更新 · 全文可读</div>
+      <h1>消防规范<span>查询平台</span></h1>
+      <p class="hero-sub">汇集建筑防火、消防设施、产品标准与消防管理领域<br class="br-desktop">国家标准及行业标准，分类检索，在线阅读全文。</p>
+      <div class="hero-search">
+        <span class="hs-icon"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5 L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <input type="text" id="heroSearch" placeholder="搜索规范名称、编号，如：GB55037 / 建筑防火 / 自动喷水" autocomplete="off">
+        <button id="heroSearchBtn">检 索</button>
+      </div>
+      <div class="hero-hot">
+        <span>热门：</span>
+        <a href="#/search?q=建筑防火通用规范">建筑防火通用规范</a>
+        <a href="#/search?q=GB50016">GB50016</a>
+        <a href="#/search?q=自动喷水灭火">自动喷水灭火</a>
+        <a href="#/search?q=消防给水">消防给水</a>
+      </div>
+    </div>
+    <div class="hero-stats" id="heroStats">
+      <div class="stat"><b id="statStd">—</b><span>收录规范</span></div>
+      <div class="stat"><b id="statCh">—</b><span>全文章节</span></div>
+      <div class="stat"><b id="statCat">—</b><span>规范分类</span></div>
+      <div class="stat"><b id="statYear">2026</b><span>数据版本</span></div>
+    </div>
+  </div>
+  <div class="hero-wave" aria-hidden="true"></div>
+</section>
+
+<!-- 主体视图容器 -->
+<main id="app" class="wrap">
+  <div class="loading" id="loading"><span class="spinner"></span> 正在加载规范数据…</div>
+</main>
+
+<!-- 页脚 -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <strong>消防规范库</strong>
+      <p>国家标准与行业标准在线查询平台，方便工程技术人员随时查阅。</p>
+    </div>
+    <div class="footer-col">
+      <h4>快速导航</h4>
+      <a href="#/library">规范大全</a>
+      <a href="#/categories">分类索引</a>
+      <a href="#/about">关于本站</a>
+    </div>
+    <div class="footer-col">
+      <h4>数据来源</h4>
+      <p>内容整理自公开的国家标准与消防行业规范，条文版权归原标准发布机构所有。</p>
+      <p>本站仅供学习参考，正式应用请以官方发布文本为准。</p>
+    </div>
+  </div>
+  <div class="footer-bottom wrap">
+    <span>© 2026 消防规范查询平台</span>
+    <span>数据版本 2026.12 · 本站为公益性资料整理</span>
+  </div>
+</footer>
+
+<!-- 搜索浮层 -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="so-box">
+    <input type="text" id="overlaySearch" placeholder="输入规范名称或编号…" autocomplete="off">
+    <button id="overlayGo">搜索</button>
+    <button class="so-close" id="overlayClose" aria-label="关闭">×</button>
+  </div>
+  <div class="so-results" id="overlayResults"></div>
+</div>
+
+<!-- 回到顶部 -->
+<button class="backtop" id="backTop" title="回到顶部">↑</button>
+
+<script src="app.js"></script>
+</body>
+</html>
